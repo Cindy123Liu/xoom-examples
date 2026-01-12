@@ -7,9 +7,11 @@
   <name>xoom-actors-playground-kotlin</name>
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <kotlin.version>1.6.0</kotlin.version>
+    <kotlin.version>1.9.22</kotlin.version>
     <kotlin.code.style>official</kotlin.code.style>
     <junit.version>4.13.1</junit.version>
+    <maven.compiler.source>21</maven.compiler.source>
+    <maven.compiler.target>21</maven.compiler.target>
   </properties>
   <dependencies>
     <dependency>
